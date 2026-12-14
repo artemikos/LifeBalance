@@ -1,0 +1,5 @@
+<resources>
+    <color name="lb_window_light">#F4F5F2</color>
+    <color name="lb_window_dark">#111315</color>
+    <color name="lb_icon_bg">#111315</color>
+</resources>
